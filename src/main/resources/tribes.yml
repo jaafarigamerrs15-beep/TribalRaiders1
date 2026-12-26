@@ -1,0 +1,62 @@
+# Stats and spawn settings for the 5 Tribes
+tribes:
+  WILD:
+    enabled: true
+    display-name: "Wild Tribe"
+    spawn-weight: 30
+    min-members: 5
+    max-members: 9
+    health: 24.0
+    damage: 5.0
+    speed: 0.32
+    boss-health-multiplier: 2.5
+    boss-damage-multiplier: 1.5
+    camp-radius: 16
+  ARCHER:
+    enabled: true
+    display-name: "Archer Tribe"
+    spawn-weight: 25
+    min-members: 4
+    max-members: 8
+    health: 22.0
+    damage: 4.5
+    speed: 0.31
+    boss-health-multiplier: 2.4
+    boss-damage-multiplier: 1.4
+    camp-radius: 17
+  WARRIOR:
+    enabled: true
+    display-name: "Warrior Tribe"
+    spawn-weight: 20
+    min-members: 4
+    max-members: 7
+    health: 32.0
+    damage: 6.5
+    speed: 0.28
+    boss-health-multiplier: 2.8
+    boss-damage-multiplier: 1.6
+    camp-radius: 18
+  RIDER:
+    enabled: true
+    display-name: "Rider Tribe"
+    spawn-weight: 15
+    min-members: 4
+    max-members: 6
+    health: 28.0
+    damage: 6.0
+    speed: 0.34
+    boss-health-multiplier: 2.6
+    boss-damage-multiplier: 1.5
+    camp-radius: 19
+  ROYAL:
+    enabled: true
+    display-name: "Royal Tribe"
+    spawn-weight: 10
+    min-members: 4
+    max-members: 6
+    health: 40.0
+    damage: 8.0
+    speed: 0.30
+    boss-health-multiplier: 3.2
+    boss-damage-multiplier: 1.8
+    camp-radius: 20

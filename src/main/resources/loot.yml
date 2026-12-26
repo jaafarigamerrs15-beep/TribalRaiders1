@@ -1,0 +1,32 @@
+# Chest Loot Tables per Tribe (Material:Min:Max:Chance)
+chests:
+  WILD:
+    - "COOKED_BEEF:3:8:0.85"
+    - "IRON_INGOT:2:5:0.60"
+    - "LEATHER:4:10:0.80"
+    - "BONE:4:9:0.70"
+    - "IRON_AXE:1:1:0.25"
+  ARCHER:
+    - "ARROW:16:40:0.95"
+    - "COOKED_CHICKEN:3:7:0.80"
+    - "IRON_INGOT:2:6:0.55"
+    - "BOW:1:1:0.30"
+    - "EMERALD:1:3:0.35"
+  WARRIOR:
+    - "IRON_INGOT:4:10:0.80"
+    - "GOLDEN_APPLE:1:2:0.30"
+    - "COOKED_PORKCHOP:4:8:0.80"
+    - "SHIELD:1:1:0.35"
+    - "IRON_SWORD:1:1:0.30"
+  RIDER:
+    - "SADDLE:1:1:0.45"
+    - "IRON_HORSE_ARMOR:1:1:0.30"
+    - "HAY_BLOCK:4:10:0.75"
+    - "GOLD_INGOT:3:7:0.55"
+    - "BREAD:6:12:0.85"
+  ROYAL:
+    - "GOLD_INGOT:6:14:0.85"
+    - "DIAMOND:1:4:0.50"
+    - "GOLDEN_APPLE:2:4:0.65"
+    - "EMERALD:3:8:0.70"
+    - "DIAMOND_SWORD:1:1:0.20"

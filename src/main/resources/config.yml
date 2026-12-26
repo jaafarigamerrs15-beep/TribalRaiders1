@@ -1,0 +1,63 @@
+# TribalRaiders - Main Configuration (Paper 1.21.10)
+debug: false
+
+worlds:
+  allowed:
+    - world
+
+biomes:
+  blocked:
+    - OCEAN
+    - DEEP_OCEAN
+    - COLD_OCEAN
+    - DEEP_COLD_OCEAN
+    - FROZEN_OCEAN
+    - DEEP_FROZEN_OCEAN
+    - LUKEWARM_OCEAN
+    - WARM_OCEAN
+    - RIVER
+    - FROZEN_RIVER
+
+spawning:
+  enabled: true
+  check-interval-seconds: 180
+  max-active-camps-per-world: 8
+  max-total-tribal-entities: 120
+  min-distance-from-player: 80
+  max-distance-from-player: 220
+  min-distance-between-camps: 250
+  min-player-playtime-minutes: 15
+  camp-build-blocks-per-tick: 25
+
+# Territory Raids: Tribes periodically attack player bases/territories over time
+territory-raids:
+  enabled: true
+  check-interval-seconds: 120
+  min-cooldown-minutes: 25
+  raid-chance-per-check: 0.35
+  night-raid-bonus-chance: 0.25
+  min-player-playtime-minutes: 20
+  spawn-distance-min: 32
+  spawn-distance-max: 48
+  escalate-over-time: true
+
+mask:
+  prevent-all-tribes-attack: true
+  boss-drop-chance: 1.0
+
+warfare:
+  enabled: true
+  detection-radius: 36.0
+
+reputation:
+  kill-member-penalty: -10
+  kill-boss-penalty: -35
+  neutral-threshold: 10
+  ally-threshold: 50
+
+resource-pack:
+  enabled: false
+  url: ""
+  sha1: ""
+  force: false
+  prompt: "Please accept the Tribal Raiders Resource Pack to see custom tribal masks!"

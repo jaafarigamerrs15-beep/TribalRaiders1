@@ -1,0 +1,19 @@
+missions:
+  hunt_wild:
+    title: "Wild Tribe Hunter"
+    type: KILL_MEMBER
+    tribe: WILD
+    target-amount: 5
+    reward-reputation-tribe: WARRIOR
+    reward-reputation: 25
+    reward-material: IRON_INGOT
+    reward-amount: 8
+  slay_royal_boss:
+    title: "Crown Breaker"
+    type: KILL_BOSS
+    tribe: ROYAL
+    target-amount: 1
+    reward-reputation-tribe: WILD
+    reward-reputation: 40
+    reward-material: DIAMOND
+    reward-amount: 3

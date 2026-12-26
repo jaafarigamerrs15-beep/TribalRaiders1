@@ -1,0 +1,28 @@
+name: TribalRaiders
+version: '1.0.0'
+main: ir.tribalraiders.TribalRaidersPlugin
+api-version: '1.21'
+author: Mehrdad
+description: Dynamic Tribal Raiders plugin with 5 tribes, camps, territory raids, masks, warfare, reputation, and missions.
+softdepend:
+  - WorldGuard
+  - Geyser-Spigot
+  - floodgate
+  - AuthMe
+  - ViaVersion
+  - ViaBackwards
+
+commands:
+  tribal:
+    description: Main command for TribalRaiders
+    usage: /tribal help
+    aliases: [tr, tribes]
+    permission: tribalraiders.admin
+
+permissions:
+  tribalraiders.admin:
+    description: Full administrative access to TribalRaiders
+    default: op
+  tribalraiders.user:
+    description: Basic player commands (reputation, missions)
+    default: true
